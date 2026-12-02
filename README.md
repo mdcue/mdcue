@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Musaddiq 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-musaddiq-2bb429444) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msdqmovan@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-musaddiq-2bb429444) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msdqmovan@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://mdcue.github.io/)
 
 I’m a Computer Science student who enjoys breaking down complex problems and building practical, low-overhead tools. I focus primarily on system-level utility applications, automated workflows, and data processing.
 
