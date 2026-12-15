@@ -47,13 +47,13 @@ Figures as of December 2026. Both run on Windows only.
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mdcue&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;card_width=420&amp;bg_color=15171C&amp;title_color=93A2FF&amp;text_color=ECEDE7&amp;icon_color=93A2FF&amp;border_color=2C2F36">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdcue&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;card_width=420&amp;bg_color=ECEDE7&amp;title_color=1F35C4&amp;text_color=16181C&amp;icon_color=1F35C4&amp;border_color=D3D6CC" alt="Commits made on GitHub in the last year">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mdcue&amp;hide_border=false&amp;card_height=190&amp;background=15171C&amp;border=2C2F36&amp;stroke=2C2F36&amp;ring=93A2FF&amp;fire=93A2FF&amp;currStreakNum=ECEDE7&amp;sideNums=ECEDE7&amp;currStreakLabel=93A2FF&amp;sideLabels=A2A79B&amp;dates=A2A79B&amp;locale=en">
+  <img src="https://streak-stats.demolab.com/?user=mdcue&amp;hide_border=false&amp;card_height=190&amp;background=ECEDE7&amp;border=D3D6CC&amp;stroke=D3D6CC&amp;ring=1F35C4&amp;fire=1F35C4&amp;currStreakNum=16181C&amp;sideNums=16181C&amp;currStreakLabel=1F35C4&amp;sideLabels=5E6459&amp;dates=5E6459&amp;locale=en" alt="Total contributions, current streak and longest streak on GitHub">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=6&amp;card_width=420&amp;bg_color=15171C&amp;title_color=93A2FF&amp;text_color=ECEDE7&amp;border_color=2C2F36">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=6&amp;card_width=420&amp;bg_color=ECEDE7&amp;title_color=1F35C4&amp;text_color=16181C&amp;border_color=D3D6CC" alt="Most used languages across my repositories">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=7&amp;card_width=495&amp;bg_color=15171C&amp;title_color=93A2FF&amp;text_color=ECEDE7&amp;border_color=2C2F36">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=7&amp;card_width=495&amp;bg_color=ECEDE7&amp;title_color=1F35C4&amp;text_color=16181C&amp;border_color=D3D6CC" alt="Most used languages across my repositories: Rust, Python, JavaScript">
 </picture>
 
 ## How I build
