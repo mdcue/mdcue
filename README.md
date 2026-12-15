@@ -1,36 +1,72 @@
-# Hi, I'm Muhammad Musaddiq 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/og-dark.png">
+  <img src="assets/og.png" alt="Muhammad Musaddiq — desktop software in Rust and Python. Built to keep your data local.">
+</picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-musaddiq-2bb429444) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msdqmovan@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://mdcue.github.io/)
+[Portfolio](https://mdcue.github.io/) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [Email](mailto:msdqmovan@gmail.com)
 
-I’m a Computer Science student who enjoys breaking down complex problems and building practical, low-overhead tools. I focus primarily on system-level utility applications, automated workflows, and data processing.
-
----
-
-### 🛠 Tech & Tools
-
-- **Languages:** Python, Rust, Java, JavaScript, TypeScript, C
-- **Frameworks & UI:** Tauri v2, Tkinter, HTML/CSS
-- **Tools & Data:** Git, Pandas, BeautifulSoup4, OpenPyXL, JSON/CSV Parsing
+Third-year computer science student in Karachi. I build local-first desktop software in Rust and Python: small tools that run on your machine, keep your data there, and never ask you to make an account.
 
 ---
 
-### 🚀 Featured Projects
+## Now
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Wisply](https://github.com/mdcue/wisply)** | A lightweight, private Windows system tray app that monitors background events like game deals, trending repositories, and custom reminders. | `Rust` `Tauri 2` |
-| **[Siphon](https://github.com/mdcue/siphon)** | A desktop data-extraction tool that parses HTML tables from web pages into clean, structured Excel, CSV, and JSON files. Features both GUI and CLI modes. | `Python` `Tkinter` |
+- **Wisply** — early alpha. Tray watchers for game deals, trending repositories and your own reminders. Rust, Tauri 2.
+- **Siphon** — a Windows table scraper with a window and a command line, and about 600 tests behind it.
+- **mdcue.github.io** — the portfolio, rebuilt as one static page with no framework and no JavaScript.
 
----
+## Selected work
 
-### 📊 GitHub Stats & Activity
+![The Wisply Hub, with wisps on the dashboard](assets/wisply.png)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdcue&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
+### Wisply
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Contributions-500%2B-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions" />
-  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20Rust-blue?style=for-the-badge&logo=python&logoColor=white" alt="Stack" />
-  <img src="https://img.shields.io/badge/Focus-Desktop%20%26%20CLI%20Tools-orange?style=for-the-badge" alt="Focus" />
-</p>
+A tray app that watches the few things you actually care about — game deals, trending GitHub projects, your own reminders — and stays quiet until something genuinely new turns up. Local SQLite database, no account, no tracking, and text from the internet is cleaned and its links checked before it reaches your screen.
+
+<sub><code>v0.1 alpha</code> · <code>Rust</code> · <code>Tauri 2</code> · <code>SQLite</code> · <code>Windows</code></sub>
+
+**[mdcue/wisply →](https://github.com/mdcue/wisply)**
+
+![Siphon with a table from a web page, ready to export](assets/siphon.png)
+
+### Siphon
+
+Pulls the tables off a web page and saves them as CSV, Excel or JSON: merged cells repaired, footnote markers stripped, and `$1,234.50` or `12%` turned into real numbers Excel can add up. The window and the command line share one core that never imports tkinter, which is why most of it is tested without a screen.
+
+<sub><code>MIT</code> · <code>Python 3.13</code> · <code>tkinter</code> · <code>BeautifulSoup</code> · <code>openpyxl</code> · <code>Windows</code></sub>
+
+**[mdcue/siphon →](https://github.com/mdcue/siphon)**
+
+## By the numbers
+
+|                            | Wisply              | Siphon           |
+| :------------------------- | :------------------ | :--------------- |
+| Commits                    | 310                 | 272              |
+| Automated tests            | 210                 | ~600             |
+| Built with                 | Rust · Tauri 2      | Python · tkinter |
+| Licence                    | All rights reserved | MIT              |
+
+<sub>Figures as of December 2026. Both projects are Windows only.</sub>
+
+## How I build
+
+- **Local first.** No accounts, no telemetry, no server in the middle. Wisply's data is a file in `%APPDATA%`; Siphon contacts only the address you paste.
+- **Logic that runs without a window.** Both projects keep a core with no UI imports, so the parts that matter are covered by tests rather than click-throughs.
+- **Polite on the network.** Siphon reads `robots.txt`, waits at least a second between requests, and reuses a page it downloaded in the last five minutes.
+- **Small dependencies, small binaries.** The Wisply rewrite happened because the old build shipped an entire Python runtime to put an icon in the tray.
+
+## Toolbox
+
+**Languages:** Python, Rust, Java, JavaScript, TypeScript, C
+
+**Desktop:** Tauri 2, tkinter, ttkbootstrap, HTML/CSS
+
+**Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
+
+**Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
+
+## Contact
+
+[msdqmovan@gmail.com](mailto:msdqmovan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [mdcue.github.io](https://mdcue.github.io/)
+
+Karachi, Pakistan (UTC+5). Open to internships.
