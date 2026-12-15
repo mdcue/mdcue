@@ -15,11 +15,9 @@ I'm a third-year computer science student in Karachi, and I build local-first de
 - **Siphon**: a Windows table scraper with a window and a command line, and about 600 tests behind it.
 - **The portfolio**: one static page, no framework and no JavaScript.
 
-## Selected work
-
 ![The Wisply Hub on the Discover tab, showing the three wisps and what each does](assets/wisply.png)
 
-### Wisply
+## Wisply
 
 A tray app that watches the few things you care about (game deals, trending GitHub projects, your reminders) and stays quiet until something new turns up. Everything lives in a local SQLite database with no account and no tracking, and text pulled from the internet is cleaned and its links checked before it reaches the screen.
 
@@ -29,7 +27,7 @@ A tray app that watches the few things you care about (game deals, trending GitH
 
 ![Siphon in the dark theme, with a table from a web page ready to export](assets/siphon.png)
 
-### Siphon
+## Siphon
 
 Pulls the tables off a web page and saves them as CSV, Excel or JSON: merged cells repaired, footnote markers stripped, and `$1,234.50` or `12%` turned into real numbers Excel can add up. The window and the command line share a core that never imports tkinter, so most of it is tested without a screen.
 
@@ -45,6 +43,18 @@ Pulls the tables off a web page and saves them as CSV, Excel or JSON: merged cel
 | **Siphon** | 272 | ~600 | Python, tkinter | MIT |
 
 Figures as of December 2026. Both run on Windows only.
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mdcue&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;card_width=420&amp;bg_color=15171C&amp;title_color=93A2FF&amp;text_color=ECEDE7&amp;icon_color=93A2FF&amp;border_color=2C2F36">
+  <img src="https://github-readme-stats.vercel.app/api?username=mdcue&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;card_width=420&amp;bg_color=ECEDE7&amp;title_color=1F35C4&amp;text_color=16181C&amp;icon_color=1F35C4&amp;border_color=D3D6CC" alt="Commits made on GitHub in the last year">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=6&amp;card_width=420&amp;bg_color=15171C&amp;title_color=93A2FF&amp;text_color=ECEDE7&amp;border_color=2C2F36">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=6&amp;card_width=420&amp;bg_color=ECEDE7&amp;title_color=1F35C4&amp;text_color=16181C&amp;border_color=D3D6CC" alt="Most used languages across my repositories">
+</picture>
 
 ## How I build
 
