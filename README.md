@@ -17,7 +17,7 @@ Third-year computer science student in Karachi. I build local-first desktop soft
 
 ## Selected work
 
-![The Wisply Hub, with wisps on the dashboard](assets/wisply.png)
+![The Wisply Hub on the Discover tab, showing the three wisps and what each does](assets/wisply.png)
 
 ### Wisply
 
@@ -27,7 +27,7 @@ A tray app that watches the few things you actually care about — game deals, t
 
 **[mdcue/wisply →](https://github.com/mdcue/wisply)**
 
-![Siphon with a table from a web page, ready to export](assets/siphon.png)
+![Siphon in the dark theme, with a table from a web page ready to export](assets/siphon.png)
 
 ### Siphon
 
