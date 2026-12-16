@@ -15,32 +15,32 @@ I'm a third-year computer science student in Karachi, and I build local-first de
 - **Siphon**: a Windows table scraper with a window and a command line, and about 600 tests behind it.
 - **The portfolio**: one static page, no framework and no JavaScript.
 
-![The Wisply Hub on the Discover tab, showing the three wisps and what each does](assets/wisply.png)
-
 ## Wisply
+
+![The Wisply Hub on the Discover tab, showing the three wisps and what each does](assets/wisply.png)
 
 A tray app that watches the few things you care about (game deals, trending GitHub projects, your reminders) and stays quiet until something new turns up. Everything lives in a local SQLite database with no account and no tracking, and text pulled from the internet is cleaned and its links checked before it reaches the screen.
 
-**v0.1 alpha** · Rust · Tauri 2 · SQLite · Windows
+v0.1 alpha · Rust · Tauri 2 · SQLite · Windows · All rights reserved
 
-**[mdcue/wisply](https://github.com/mdcue/wisply)**
-
-![Siphon in the dark theme, with a table from a web page ready to export](assets/siphon.png)
+[mdcue/wisply](https://github.com/mdcue/wisply)
 
 ## Siphon
 
+![Siphon in the dark theme, with a table from a web page ready to export](assets/siphon.png)
+
 Pulls the tables off a web page and saves them as CSV, Excel or JSON: merged cells repaired, footnote markers stripped, and `$1,234.50` or `12%` turned into real numbers Excel can add up. The window and the command line share a core that never imports tkinter, so most of it is tested without a screen.
 
-**MIT** · Python 3.13 · tkinter · BeautifulSoup · openpyxl · Windows
+MIT · Python 3.13 · tkinter · BeautifulSoup · openpyxl · Windows
 
-**[mdcue/siphon](https://github.com/mdcue/siphon)**
+[mdcue/siphon](https://github.com/mdcue/siphon)
 
 ## By the numbers
 
-| Project | Commits | Tests | Built with | Licence |
-| :--- | ---: | ---: | :--- | :--- |
-| **Wisply** | 310 | 210 | Rust, Tauri 2 | All rights reserved |
-| **Siphon** | 272 | ~600 | Python, tkinter | MIT |
+| Project | Commits | Tests |
+| :--- | ---: | ---: |
+| **Wisply** | 310 | 210 |
+| **Siphon** | 272 | ~600 |
 
 Figures as of December 2026. Both run on Windows only.
 
@@ -52,8 +52,8 @@ Figures as of December 2026. Both run on Windows only.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=7&amp;card_width=495&amp;bg_color=15171C&amp;title_color=93A2FF&amp;text_color=ECEDE7&amp;border_color=2C2F36">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdcue&amp;layout=compact&amp;langs_count=7&amp;card_width=495&amp;bg_color=ECEDE7&amp;title_color=1F35C4&amp;text_color=16181C&amp;border_color=D3D6CC" alt="Most used languages across my repositories: Rust, Python, JavaScript">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.png">
+  <img src="assets/languages.png" width="495" alt="Share of code by bytes: Rust 44 percent, Python 43.3, JavaScript 7.3, other 5.4">
 </picture>
 
 ## How I build
@@ -66,13 +66,10 @@ The Wisply rewrite exists because the old build shipped an entire Python runtime
 
 ## Toolbox
 
-**Languages:** Python, Rust, Java, JavaScript, TypeScript, C
-
-**Desktop:** Tauri 2, tkinter, ttkbootstrap, HTML/CSS
-
-**Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
-
-**Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
+- **Languages:** Python, Rust, Java, JavaScript, TypeScript, C
+- **Desktop:** Tauri 2, tkinter, ttkbootstrap, HTML/CSS
+- **Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
+- **Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
 
 ## Contact
 
