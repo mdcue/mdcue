@@ -5,7 +5,7 @@
 
 [Portfolio](https://mdcue.github.io/) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [Email](mailto:msdqmovan@gmail.com)
 
-I'm a third-year computer science student in Karachi, and I build local-first desktop software in Rust and Python. Small tools that run on your machine, keep your data there, and never ask you to make an account.
+I'm a third-year computer science student in Karachi, and I build local-first desktop software in Rust and Python, plus web apps in TypeScript. Small tools that run on your machine, keep your data there, and never ask you to make an account.
 
 ---
 
@@ -13,6 +13,7 @@ I'm a third-year computer science student in Karachi, and I build local-first de
 
 - **Wisply**: early alpha. Tray watchers for game deals, trending repositories and your own reminders, in Rust with Tauri 2.
 - **Siphon**: a Windows table scraper with a window and a command line, and about 600 tests behind it.
+- **Wada Lab**: a web app for exploring Sanzo Wada's colour combinations, checking contrast and exporting palettes.
 - **The portfolio**: one static page, no framework and no JavaScript.
 
 ## Wisply
@@ -35,14 +36,25 @@ MIT · Python 3.13 · tkinter · BeautifulSoup · openpyxl · Windows
 
 [mdcue/siphon](https://github.com/mdcue/siphon)
 
+## Wada Lab
+
+![Wada Lab, an explorer for Sanzo Wada's colour combinations](assets/wada-lab.png)
+
+Explores Sanzo Wada's 348 colour combinations: test WCAG contrast, pick colours on a wheel, build palettes and export CSS, Tailwind or JSON tokens. It is a static site with no accounts.
+
+MIT · React · TypeScript · Vite · Web
+
+[Live site](https://mdcue.github.io/wada-lab/) · [mdcue/wada-lab](https://github.com/mdcue/wada-lab)
+
 ## By the numbers
 
 | Project | Commits | Tests |
 | :--- | ---: | ---: |
 | **Wisply** | 310 | 210 |
 | **Siphon** | 272 | ~600 |
+| **Wada Lab** | 19 | 127 |
 
-Figures as of December 2026. Both run on Windows only.
+Figures as of December 2026. Wisply and Siphon run on Windows only; Wada Lab runs in the browser.
 
 ## Activity
 
@@ -60,7 +72,7 @@ Figures as of December 2026. Both run on Windows only.
 
 Nothing leaves your machine. Wisply keeps its data in a file under `%APPDATA%`, and Siphon contacts only the address you paste.
 
-Both projects keep a core with no UI imports, so the parts that matter are covered by tests instead of click-throughs. On the network, Siphon plays fair: it reads `robots.txt` and waits at least a second between requests.
+Wisply and Siphon keep a core with no UI imports, so the parts that matter are covered by tests instead of click-throughs. On the network, Siphon plays fair: it reads `robots.txt` and waits at least a second between requests.
 
 The Wisply rewrite exists because the old build shipped an entire Python runtime to put an icon in the tray.
 
@@ -68,6 +80,7 @@ The Wisply rewrite exists because the old build shipped an entire Python runtime
 
 - **Languages:** Python, Rust, Java, JavaScript, TypeScript, C
 - **Desktop:** Tauri 2, tkinter, ttkbootstrap, HTML/CSS
+- **Web:** React, Vite, HTML/CSS
 - **Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
 - **Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
 
