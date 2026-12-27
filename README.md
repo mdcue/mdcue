@@ -5,16 +5,26 @@
 
 [Portfolio](https://mdcue.github.io/) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [Email](mailto:msdqmovan@gmail.com)
 
-I'm a third-year computer science student in Karachi, and I build local-first desktop software in Rust and Python, plus web apps in TypeScript. Small tools that run on your machine, keep your data there, and never ask you to make an account.
+I'm a third-year computer science student in Karachi, and I build web apps in TypeScript plus local-first desktop software in Rust and Python. Small tools that run on your machine, keep your data there, and never ask you to make an account.
 
 ---
 
 ## Now
 
+- **Wada Lab**: a web app for exploring Sanzo Wada's 348 colour combinations, checking whether they work on screen and exporting them as code.
 - **Wisply**: early alpha. Tray watchers for game deals, trending repositories and your own reminders, in Rust with Tauri 2.
 - **Siphon**: a Windows table scraper with a window and a command line, and about 600 tests behind it.
-- **Wada Lab**: a web app for exploring Sanzo Wada's colour combinations, checking contrast and exporting palettes.
 - **The portfolio**: one static page, no framework and no JavaScript.
+
+## Wada Lab
+
+![Wada Lab, an explorer for Sanzo Wada's colour combinations](assets/wada-lab.png)
+
+Wada's 1933 book *A Dictionary of Color Combinations* holds 159 inks and 348 combinations of two to four colours. Wada Lab lets you browse and filter them by tone and contrast, check WCAG readability in light and dark with a full pairwise matrix, simulate protanopia, deuteranopia and monochrome, and find the closest Wada ink on a colour wheel using CIEDE2000. Build your own mix with harmony rules and lockable slots, then export light and dark tokens as CSS, Tailwind v3 or v4, or JSON, or share a palette by link. It runs as one static page with no backend or tracking, and no accounts.
+
+MIT · React · TypeScript · Vite · Web
+
+[Live site](https://mdcue.github.io/wada-lab/) · [mdcue/wada-lab](https://github.com/mdcue/wada-lab)
 
 ## Wisply
 
@@ -36,23 +46,13 @@ MIT · Python 3.13 · tkinter · BeautifulSoup · openpyxl · Windows
 
 [mdcue/siphon](https://github.com/mdcue/siphon)
 
-## Wada Lab
-
-![Wada Lab, an explorer for Sanzo Wada's colour combinations](assets/wada-lab.png)
-
-Explores Sanzo Wada's 348 colour combinations: test WCAG contrast, pick colours on a wheel, build palettes and export CSS, Tailwind or JSON tokens. It is a static site with no accounts.
-
-MIT · React · TypeScript · Vite · Web
-
-[Live site](https://mdcue.github.io/wada-lab/) · [mdcue/wada-lab](https://github.com/mdcue/wada-lab)
-
 ## By the numbers
 
 | Project | Commits | Tests |
 | :--- | ---: | ---: |
+| **Wada Lab** | 35 | 167 |
 | **Wisply** | 310 | 210 |
 | **Siphon** | 272 | ~600 |
-| **Wada Lab** | 19 | 127 |
 
 Figures as of December 2026. Wisply and Siphon run on Windows only; Wada Lab runs in the browser.
 
