@@ -5,7 +5,7 @@
 
 [Portfolio](https://mdcue.github.io/) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [Email](mailto:msdqmovan@gmail.com)
 
-I'm a third-year computer science student in Karachi, and I build web apps in TypeScript plus local-first desktop software in Rust and Python. Small tools that run on your machine, keep your data there, and never ask you to make an account.
+Hello! I'm a third-year computer science student in Karachi, and I build web apps in TypeScript plus local-first desktop software in Rust and Python. Small tools that run on your machine, keep your data there, and never ask you to make an account. Get some insight on what I have showcased, more to come.
 
 ---
 
