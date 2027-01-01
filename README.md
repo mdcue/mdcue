@@ -58,3 +58,39 @@ Figures as of December 2026. Wisply and Siphon run on Windows only; Wada Lab run
 ## Activity
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mdcue&amp;background=0F1622&amp;border=263347&amp;stroke=263347&amp;ring=60A5FA&amp;fire=60A5FA&amp;currStreakNum=EEF2F8&amp;sideNums=EEF2F8&amp;currStreakLabel=60A5FA&amp;sideLabels=9FB0C7&amp;dates=9FB0C7">
+  <img src="https://streak-stats.demolab.com/?user=mdcue&amp;background=F4F6F9&amp;border=BCC7D8&amp;stroke=BCC7D8&amp;ring=1D4ED8&amp;fire=1D4ED8&amp;currStreakNum=101D2E&amp;sideNums=101D2E&amp;currStreakLabel=1D4ED8&amp;sideLabels=3A4B61&amp;dates=3A4B61" alt="Total contributions, current streak and longest streak on GitHub">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.png">
+  <img src="assets/languages.png" width="495" alt="Share of code by bytes: Rust 44 percent, Python 43.3, JavaScript 7.3, other 5.4">
+</picture>
+
+## How I build
+
+No accounts, no tracking. Wisply keeps its data in a file under `%APPDATA%`, and Siphon contacts only the address you paste.
+
+Wisply and Siphon keep a core with no UI imports, so the parts that matter are covered by tests instead of click-throughs. On the network, Siphon plays fair: it reads `robots.txt` and waits at least a second between requests.
+
+The Wisply rewrite exists because the old build shipped an entire Python runtime to put an icon in the tray.
+
+## Technical Ledger
+
+- **Languages:** Python, TypeScript, JavaScript, Rust, SQL, Java, C, HTML/CSS
+- **Frameworks:** React, Vite, Tailwind CSS, Tauri 2, Tkinter, ttkbootstrap, SQLite
+- **Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
+- **Practices:** Automated testing, web accessibility, app security, CI/CD
+- **Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
+
+## Education & Certifications
+
+- **BS Computer Science (6th Semester)**, Virtual University of Pakistan · 2024 to present
+- **CCNA: Introduction to Networks**, Cisco Networking Academy · Jan 2026
+- **Data Analytics & Business Intelligence**, DigiSkills.pk · Mar 2026
+
+## Contact
+
+[msdqmovan@gmail.com](mailto:msdqmovan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [mdcue.github.io](https://mdcue.github.io/)
+
+Karachi, Pakistan (UTC+5). Open to SWE internships and full-time roles.
