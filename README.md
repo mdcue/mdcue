@@ -77,11 +77,10 @@ The Wisply rewrite exists because the old build shipped an entire Python runtime
 
 ## Technical Ledger
 
-- **Languages:** Python, TypeScript, JavaScript, Rust, SQL, Java, C, HTML/CSS
-- **Frameworks:** React, Vite, Tailwind CSS, Tauri 2, Tkinter, ttkbootstrap, SQLite
-- **Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
-- **Practices:** Automated testing, web accessibility, app security, CI/CD
-- **Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg">
+  <img src="assets/ledger.svg" width="495" alt="Languages: Python, TypeScript, JavaScript, Rust, SQL, Java, C, HTML/CSS. Frameworks: React, Vite, Tailwind CSS, Tauri 2, Tkinter, ttkbootstrap, SQLite. Data: Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing. Practices: automated testing, web accessibility, app security, CI/CD. Everyday: Git, pytest, cargo test, cargo clippy, PyInstaller.">
+</picture>
 
 ## Education & Certifications
 
