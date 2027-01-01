@@ -16,7 +16,7 @@ Hello! I'm a third-year computer science student in Karachi, and I build web app
 - **Siphon**: a Windows table scraper with a window and a command line, backed by 625 tests.
 - **The portfolio**: the Blueprint & Cobalt Specimen Index, one static page with no framework and no build step.
 
-## Specimen 01 — Wada Lab
+## Wada Lab
 
 ![Wada Lab, an explorer for Sanzo Wada's colour combinations](assets/wada-lab.png)
 
@@ -26,7 +26,7 @@ MIT · React · TypeScript · Vite · Tailwind CSS · Web
 
 [Live site](https://mdcue.github.io/wada-lab/) · [mdcue/wada-lab](https://github.com/mdcue/wada-lab)
 
-## Specimen 02 — Wisply
+## Wisply
 
 ![The Wisply Hub on the Discover tab, showing the three wisps and what each does](assets/wisply.png)
 
@@ -36,7 +36,7 @@ v0.1 alpha · Rust · Tauri 2 · SQLite · Windows · All rights reserved
 
 [mdcue/wisply](https://github.com/mdcue/wisply)
 
-## Specimen 03 — Siphon
+## Siphon
 
 ![Siphon in the dark theme, with a table from a web page ready to export](assets/siphon.png)
 
