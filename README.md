@@ -63,8 +63,8 @@ Figures as of December 2026. Wisply and Siphon run on Windows only; Wada Lab run
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.png">
-  <img src="assets/languages.png" width="495" alt="Share of code by bytes: Rust 44 percent, Python 43.3, JavaScript 7.3, other 5.4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tests-dark.svg">
+  <img src="assets/tests.svg" width="495" alt="Automated tests: Siphon 625, Wisply 250+, Wada Lab 160+">
 </picture>
 
 ## How I build
