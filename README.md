@@ -5,18 +5,15 @@
 
 [Portfolio](https://mdcue.github.io/) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [Email](mailto:msdqmovan@gmail.com)
 
-Hello! I'm a third-year computer science student in Karachi, and I build web apps in TypeScript plus local-first desktop software in Rust and Python. Small tools that run on your machine, keep your data there, and never ask you to make an account. Get some insight on what I have showcased, more to come.
+Hello! I'm a third-year computer science student in Karachi, and I build web apps in TypeScript plus local-first desktop software in Rust and Python. Small tools that run on your machine, keep your data there, and never ask you to make an account. Three of my projects are below, with more to come.
 
 ---
 
 ## Now
 
-- **Wada Lab**: a static web explorer for Sanzo Wada's 348 colour combinations, with WCAG checks, colour-vision previews and code exports.
-- **Wisply**: early alpha. A local-first Windows tray hub for game deals, trending repositories and your own reminders, in Rust with Tauri 2.
-- **Siphon**: a Windows table scraper with a window and a command line, backed by 625 tests.
-- **The portfolio**: the Blueprint & Cobalt Specimen Index, one static page with no framework and no build step.
+Wisply is in early alpha, and my [portfolio](https://mdcue.github.io/) has a new Blueprint & Cobalt Specimen Index design.
 
-## Wada Lab
+## Specimen 01 — Wada Lab
 
 ![Wada Lab, an explorer for Sanzo Wada's colour combinations](assets/wada-lab.png)
 
@@ -26,7 +23,7 @@ MIT · React · TypeScript · Vite · Tailwind CSS · Web
 
 [Live site](https://mdcue.github.io/wada-lab/) · [mdcue/wada-lab](https://github.com/mdcue/wada-lab)
 
-## Wisply
+## Specimen 02 — Wisply
 
 ![The Wisply Hub on the Discover tab, showing the three wisps and what each does](assets/wisply.png)
 
@@ -36,7 +33,7 @@ v0.1 alpha · Rust · Tauri 2 · SQLite · Windows · All rights reserved
 
 [mdcue/wisply](https://github.com/mdcue/wisply)
 
-## Siphon
+## Specimen 03 — Siphon
 
 ![Siphon in the dark theme, with a table from a web page ready to export](assets/siphon.png)
 
@@ -61,39 +58,3 @@ Figures as of December 2026. Wisply and Siphon run on Windows only; Wada Lab run
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mdcue&amp;hide_border=false&amp;card_height=190&amp;background=15171C&amp;border=2C2F36&amp;stroke=2C2F36&amp;ring=93A2FF&amp;fire=93A2FF&amp;currStreakNum=ECEDE7&amp;sideNums=ECEDE7&amp;currStreakLabel=93A2FF&amp;sideLabels=A2A79B&amp;dates=A2A79B&amp;locale=en">
-  <img src="https://streak-stats.demolab.com/?user=mdcue&amp;hide_border=false&amp;card_height=190&amp;background=F4F6F9&amp;border=BCC7D8&amp;stroke=BCC7D8&amp;ring=1D4ED8&amp;fire=1D4ED8&amp;currStreakNum=101D2E&amp;sideNums=101D2E&amp;currStreakLabel=1D4ED8&amp;sideLabels=3A4B61&amp;dates=3A4B61&amp;locale=en" alt="Total contributions, current streak and longest streak on GitHub">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.png">
-  <img src="assets/languages.png" width="495" alt="Share of code by bytes: Rust 44 percent, Python 43.3, JavaScript 7.3, other 5.4">
-</picture>
-
-## How I build
-
-Nothing leaves your machine. Wisply keeps its data in a file under `%APPDATA%`, and Siphon contacts only the address you paste.
-
-Wisply and Siphon keep a core with no UI imports, so the parts that matter are covered by tests instead of click-throughs. On the network, Siphon plays fair: it reads `robots.txt` and waits at least a second between requests.
-
-The Wisply rewrite exists because the old build shipped an entire Python runtime to put an icon in the tray.
-
-## Technical Ledger
-
-- **Languages:** Python, TypeScript, JavaScript, Rust, SQL, Java, C, HTML/CSS
-- **Frameworks:** React, Vite, Tailwind CSS, Tauri 2, Tkinter, ttkbootstrap, SQLite
-- **Data:** Pandas, BeautifulSoup, lxml, openpyxl, JSON/CSV parsing
-- **Practices:** Automated testing, web accessibility, app security, CI/CD
-- **Everyday:** Git, pytest, `cargo test`, `cargo clippy`, PyInstaller
-
-## Education & Certifications
-
-- **BS Computer Science (6th Semester)**, Virtual University of Pakistan · 2024 to present
-- **CCNA: Introduction to Networks**, Cisco Networking Academy · Jan 2026
-- **Data Analytics & Business Intelligence**, DigiSkills.pk · Mar 2026
-
-## Contact
-
-[msdqmovan@gmail.com](mailto:msdqmovan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mdcue/) · [mdcue.github.io](https://mdcue.github.io/)
-
-Karachi, Pakistan (UTC+5). Open to SWE internships and full-time roles.
