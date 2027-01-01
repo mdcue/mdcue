@@ -1,0 +1,25 @@
+name: Update streak card
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  streak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=mdcue&background=F4F6F9&border=BCC7D8&stroke=BCC7D8&ring=1D4ED8&fire=1D4ED8&currStreakNum=101D2E&sideNums=101D2E&currStreakLabel=1D4ED8&sideLabels=3A4B61&dates=3A4B61
+          path: profile/streak.svg
+      - uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=mdcue&background=0F1622&border=263347&stroke=263347&ring=60A5FA&fire=60A5FA&currStreakNum=EEF2F8&sideNums=EEF2F8&currStreakLabel=60A5FA&sideLabels=9FB0C7&dates=9FB0C7
+          path: profile/streak-dark.svg
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet || (git commit -m "chore: update streak card" && git push)
